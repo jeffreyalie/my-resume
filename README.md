@@ -10,9 +10,9 @@ I also have good IT project management experience coordinating cross-functional 
 
 ---
 
-<!-- ### Table of Content
+### Table of Content
 
-* [Areas of Experties](#areas-of-expertise)
+* [Areas of Experties](#a-quick-overview)
 * [Work Experience](#work-experience)
   - [Infrastructure Engineer - SysEng Team | Epic Games |](#infrastructure-engineer---syseng-team--epic-games--february-2020--april-2026)
   - [Studio M\&A Systems Administrator - | Previous Role at Epicgames|](#studio-ma-systems-administrator--previous-role-at-epicgames-)
@@ -20,9 +20,9 @@ I also have good IT project management experience coordinating cross-functional 
   - [System Administrator | Unicorn Black |](#system-administrator--unicorn-black---3d-animation-studio--islamabad-pakistan--2012--2016)
   - [System Administrator | Numairical Studios |](#system-administrator--numairical-studios---2d-animation-studio--islamabad-pakistan--2010--2012)
   - [Senior System Administrator | Bentley Systems |](#senior-system-administrator--bentley-systems-2005--2009--islamabad-pakistan)
-* [Education](#education)
-* [Cetrifications](#certifications)
---- -->
+* [Educational Information](#educational-information)
+* [Cetrifications Completed](#certifications-completed)
+---
 ### A Quick Overview
 
 * **Project Management:** Cross-functional team coordination, project planning, timeline and task tracking, and technical documentation using Jira, Slack, and Miro.
