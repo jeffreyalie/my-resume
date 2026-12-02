@@ -2,7 +2,7 @@
 IT Infrastructure Engineer  
 jeffreyalie75@gmail.com \| [https\://www\.linkedin.com/in/jeffreyalie/](https://www.linkedin.com/in/jeffreyalie/) \| [https\://github.com/jeffreyalie](https://github.com/jeffreyalie) \|
 
-### SUMMARY
+### Summary
 
 I bring hands-on experience bridging modern cloud automation and traditional IT infrastructure—spanning AWS, vCenter, LXD, Infrastructure as Code (IaC), Kubernetes, and full IT asset lifecycle management. 
 
@@ -23,7 +23,7 @@ I also have good IT project management experience coordinating cross-functional 
 * [Education](#education)
 * [Cetrifications](#certifications)
 ---
-### AREAS OF EXPERTISE
+### A Quick Overview
 
 * **Project Management:** Cross-functional team coordination, project planning, timeline and task tracking, and technical documentation using Jira, Slack, and Miro.
 * **M&A Infrastructure Integration:** Successfully executed the technical integration of multiple acquired companies into Epic Games, consolidating digital assets and global IT infrastructure, including Cisco switches, Palo Alto firewalls, and IT asset lifecycle management., while ensuring zero production downtime.
@@ -33,7 +33,7 @@ I also have good IT project management experience coordinating cross-functional 
 
 ---
 
-### WORK EXPERIENCE
+### Work Experience
 
 #### Infrastructure Engineer - SysEng Team | Epic Games | *February 2020 – April 2026*
 
@@ -96,14 +96,14 @@ I also have good IT project management experience coordinating cross-functional 
 
 ---
 
-### EDUCATION
+### Educational Information
 
 Master of Computer Science | Preston University, Islamabad   
 Bachelor of Science, Double Mathematics & Physics | Punjab University, Islamabad
 
 ---
 
-### CERTIFICATIONS
+### Certifications Completed
 
 * Microsoft Certified Systems Engineer (MCSE)  
 * Microsoft Certified Database Administrator (MCDBA)  
