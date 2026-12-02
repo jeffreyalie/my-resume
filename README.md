@@ -4,9 +4,9 @@ jeffreyalie75@gmail.com \| [https\://www\.linkedin.com/in/jeffreyalie/](https://
 
 ### SUMMARY
 
-I am an **IT Infrastructure Engineer** with hands-on experience spanning both modern cloud automation and full-stack traditional IT management.
-I’m looking for a great team and good people to work with.
-I would love to connect if you’re hiring in these areas!
+I bring hands-on experience bridging modern cloud automation and traditional IT infrastructure—spanning AWS, vCenter, LXD, Infrastructure as Code (IaC), Kubernetes, and full IT asset lifecycle management. 
+
+I also have good IT project management experience coordinating cross-functional teams, planning timelines, tracking deliverables, and maintaining clear technical documentation using Jira, Slack, and Miro.
 
 ---
 
@@ -26,10 +26,10 @@ I would love to connect if you’re hiring in these areas!
 ### AREAS OF EXPERTISE
 
 * **Project Management:** Cross-functional team coordination, project planning, timeline and task tracking, and technical documentation using Jira, Slack, and Miro.
-* **Mergers & Acquisitions (M&A) Integration:** Successfully executed the technical integration of multiple acquired companies into Epic Games, consolidating digital assets and global IT infrastructure, including network switches, firewalls, and IT asset lifecycle management., while ensuring zero production downtime.
+* **M&A Infrastructure Integration:** Successfully executed the technical integration of multiple acquired companies into Epic Games, consolidating digital assets and global IT infrastructure, including Cisco switches, Palo Alto firewalls, and IT asset lifecycle management., while ensuring zero production downtime.
 * **Automation & Cloud:** Automating infrastructure with Terraform, Ansible, GitHub Actions, Go, and Kubernetes.
+* **Local LLMs & Agentic AI:** Building and configuring local LLM environments, experimenting with AI agents and MCP integrations, and leveraging Claude Code for AI-assisted software development, infrastructure automation, and tool orchestration.
 * **Networking & Security:** Consolidating global network infrastructure during M&A integrations using Palo Alto firewalls, Cisco switches, pfSense, and Meraki.
-* **Physical Infrastructure & SLM:** Designing site office networks (MDF/IDF, server/rack architectures) from the ground up.
 
 ---
 
