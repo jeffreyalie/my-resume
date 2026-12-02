@@ -10,7 +10,7 @@ I also have good IT project management experience coordinating cross-functional 
 
 ---
 
-### Table of Content
+<!-- ### Table of Content
 
 * [Areas of Experties](#areas-of-expertise)
 * [Work Experience](#work-experience)
@@ -22,7 +22,7 @@ I also have good IT project management experience coordinating cross-functional 
   - [Senior System Administrator | Bentley Systems |](#senior-system-administrator--bentley-systems-2005--2009--islamabad-pakistan)
 * [Education](#education)
 * [Cetrifications](#certifications)
----
+--- -->
 ### A Quick Overview
 
 * **Project Management:** Cross-functional team coordination, project planning, timeline and task tracking, and technical documentation using Jira, Slack, and Miro.
