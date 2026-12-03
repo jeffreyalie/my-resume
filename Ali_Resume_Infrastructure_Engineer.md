@@ -1,15 +1,16 @@
 # Ali Ahmed
-**Infrastructure Engineer | Cloud Automation | IaC | CI/CD**
+Infrastructure Engineer | Cloud Automation | IaC | CI/CD |
 [jeffreyalie75@gmail.com](mailto:jeffreyalie75@gmail.com)|[linkedin.com/in/jeffreyalie/](https://www.linkedin.com/in/jeffreyalie/) | [github.com/jeffreyalie](https://github.com/jeffreyalie) |
 
-## SUMMARY
+### SUMMARY
 
 Infrastructure Engineer with experience in cloud automation, Infrastructure as Code (IaC), CI/CD and Network infrastructure. 
 I bring hands-on experience bridging modern cloud automation and traditional IT infrastructure that spans AWS, vCenter, LXD, Kubernetes and full IT asset lifecycle management. 
 Alongside technical experience, I also have IT project management experience, coordinating cross-functional teams, planning timelines, tracking deliverables and maintaining clear technical documentation using Jira, Slack and Miro.
 
+---
 
-## TECHNICAL SKILLS
+### TECHNICAL SKILLS
 
 * **Automation & IaC:** Terraform, Ansible, GitHub Actions (GHA), CI/CD Pipeline Development  
 * **Cloud & Orchestration:** Kubernetes (EKS),  Helm Charts, AWS, VMware vCenter, LXD  
@@ -20,8 +21,8 @@ Alongside technical experience, I also have IT project management experience, co
 * **Networking & Security:** Palo Alto, pfSense Firewalls, Cisco Switches, Meraki, Vulnerability Testing (Qualys, CrowdStrike)  
 * **Physical Infrastructure:** Greenfield Network Design, MDF/IDF Architecture, Rack/Server/UPS Installation, Structured Cabling
 
-
-## WORK EXPERIENCE  
+---
+### WORK EXPERIENCE  
 #### Infrastructure Engineer, SysEng Team | Epic Games | February 2020 – April 2026
 
 * Revived and optimized the CI/CD and IaC workflows (Terraform, Ansible and GitHub Actions) that provision new VMs in VMware vCenter, streamlining how new machines are requested and delivered.  
@@ -48,8 +49,9 @@ Alongside technical experience, I also have IT project management experience, co
 * Architected and managed Windows Server 2012 environments (Active Directory, DHCP, DNS) to provide a stable, scalable IT backbone for 150+ users.  
 * Engineered and optimized CentOS environments with the Nginx/MariaDB/PHP stack for high-traffic web hosting, including the taazi.com platform.
 
+---
 
-## EDUCATION & CERTIFICATIONS
+### EDUCATION & CERTIFICATIONS
 
 * Master of Computer Science | Preston University, Pakistan   
 * Bachelor of Science, Double Mathematics & Physics | Punjab University, Pakistan  
